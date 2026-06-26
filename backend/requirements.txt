@@ -1,0 +1,37 @@
+# ── Core Framework ──────────────────────────────────────
+fastapi>=0.135.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# ── LLM & Agent Framework ──────────────────────────────
+langchain-core>=0.3.30
+langchain-groq>=0.3.0
+langchain-community>=0.3.15
+langgraph>=0.2.60
+
+# ── Embeddings (local, free) ───────────────────────────
+langchain-huggingface>=0.1.2
+sentence-transformers>=3.3.0
+torch>=2.5.0
+
+# ── Database ───────────────────────────────────────────
+asyncpg>=0.30.0
+pgvector>=0.3.6
+
+# ── Redis (optional — fallback to in-memory) ──────────
+redis[hiredis]>=5.2.0
+langgraph-checkpoint-redis>=0.4.0
+
+# ── Search Tools (free, no API key) ───────────────────
+duckduckgo-search>=7.0.0
+
+# ── SSE Streaming ─────────────────────────────────────
+sse-starlette>=2.2.0
+
+# ── Utilities ─────────────────────────────────────────
+httpx>=0.28.0
+python-dotenv>=1.0.1
+simhash>=2.1.2
+feedparser>=6.0.11
+beautifulsoup4>=4.12.3
